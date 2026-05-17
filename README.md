@@ -36,14 +36,5 @@ https://drive.google.com/drive/folders/1akV6po4Nrgkc3yQrJkzA6cJlV-wBvUYs
 
 ---
 
-## Project Files
-part-4-ai-solution-design/
-│
-├── README.md
-├── solution_report.md
-└── diagrams/
-    └── solution_architecture.png
-
----
 
 For detailed explanation, refer to 'solution_report.md' file.
